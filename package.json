@@ -3,7 +3,6 @@
   "version": "0.0.1",
   "description": "pom with wdio",
   "private": false,
-  "type": "module",
   "scripts": {
     "test": "wdio run src/config/wdio.conf.js"
   },
