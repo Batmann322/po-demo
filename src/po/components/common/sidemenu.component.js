@@ -1,6 +1,8 @@
-class SideMenuComponent {
-  get rootEl() {
-    return $("#plannerSiderBar");
+const BaseCpmponent = require("./base.component");
+
+class SideMenuComponent extends BaseCpmponent {
+  constructor() {
+    super("#plannerSiderBar");
   }
 
   get name() {

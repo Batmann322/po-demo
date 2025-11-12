@@ -1,6 +1,8 @@
-class AddDoctorComponent {
-  get rootEl() {
-    return $(".new-doctor-dialog");
+const BaseCpmponent = require("../common/base.component");
+
+class AddDoctorComponent extends BaseCpmponent {
+  constructor() {
+    super(".new-doctor-dialog");
   }
 }
 

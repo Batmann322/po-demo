@@ -1,6 +1,8 @@
-class ListHeaderComponent {
-  get rootEl() {
-    return $(".specialization-types");
+const BaseCpmponent = require("../common/base.component");
+
+class ListHeaderComponent extends BaseCpmponent {
+  constructor() {
+    super(".specialization-types");
   }
 
   get addNewDoctorBtn() {
