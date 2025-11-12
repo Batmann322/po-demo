@@ -1,12 +1,20 @@
-const AddDoctorComponent = require("../components/doctors/add-doctor.component");
-const ListHeaderComponent = require("../components/doctors/list-header.component");
+const {
+  DoctorListHeader,
+  AddDoctorModal,
+  SpecialistCard,
+} = require("./../components");
+
 const BasePage = require("./base.page");
 
 class DoctorsPage extends BasePage {
   constructor() {
     super("/showcase/angular/appointmentplanner/#/doctors");
-    this.doctorListHeader = new ListHeaderComponent();
-    this.addDoctorModal = new AddDoctorComponent();
+    this.doctorListHeader = new DoctorListHeader();
+    this.addDoctorModal = new AddDoctorModal();
+  }
+
+  specialistCard(id) {
+    return new SpecialistCard(id);
   }
 }
 
